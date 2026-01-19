@@ -1,0 +1,17 @@
+[
+  {
+    "file": "sample1.txt",
+    "entities": [
+      {
+        "entity": "PER",
+        "text": "Sanjay",
+        "score": 0.95
+      },
+      {
+        "entity": "LOC",
+        "text": "Erode",
+        "score": 0.981
+      }
+    ]
+  }
+]

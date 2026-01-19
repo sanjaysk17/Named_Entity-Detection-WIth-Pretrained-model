@@ -1,0 +1,7 @@
+transformers>=4.30.0
+datasets
+matplotlib
+pandas
+tqdm
+gradio
+rich
